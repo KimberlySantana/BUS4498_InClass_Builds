@@ -119,7 +119,7 @@ On inference failure or exhausted limits: Escalate the case to the CPVC Event Pl
 
 ## 5. When to Stop or Hand Off to a Human
 
-- **Stop successfully when:** The agent has recorded an attendance likelihood estimate for the non-responsive student using the available registration, confirmation status, and approved historical attendance information.
+- **Stop successfully when:** The agent has produced a supported numeric attendance likelihood for the non-responsive student using the registration record, confirmation status, and approved historical attendance information. The result is ready for T6: Update attendance estimate.
 - **Hand off early when:** Required registration, response status, or historical attendance information is missing or conflicting, the case is unusual, or the agent cannot produce an estimate within its permitted one attempt.
 - **Hand off to:** The CPVC Event Planning Lead or to the CPVC organizer review queue
 
@@ -128,8 +128,7 @@ Stop at the first applicable budget limit or handoff condition. While awaiting r
 ## 6. Outbound Deliverable
 
 - **Status:** Completed or escalated to human.
-- **Result or recommendation:** The completed result. If escalated before reaching a supported result, write undetermined. The student's estimated attendance likelihood, such as high, moderate, or low.
-- **Evidence summary:** The registration status, confirmation response status, and relevant approved historical attendance information used for the estimate.
+- **Result or recommendation:** For a completed case, provide the student's estimated numeric attendance likelihood as a percentage, such as 40%, and identify the approved historical rate used. The estimate is for planning and does not confirm that the student will attend. If the case is escalated before a supported estimate is reached, write "undetermined."- **Evidence summary:** The registration status, confirmation response status, and relevant approved historical attendance information used for the estimate.
 - **Subtasks performed:** Permitted subtasks completed, including repeated attempts.
 - **Unresolved issues:** Remaining uncertainties or questions; use none only if no unresolved issue remains.
 - **Handoff note:** Reason for stopping, unresolved questions, and what the reviewer needs to decide; write "Not applicable" for a completed task.
